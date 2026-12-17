@@ -15,7 +15,7 @@ def simulate_production_line(batches=10):
         
         status = "NOMINAL" if first_pass_yield_pct >= 90 else "YIELD ALERT"
         
-        print(f"Batch {batch:02d}: Yield={first_pass_yield_pct:.1f}% | Status={status}")
+        print(f"Batch {batch:02d}: Yield={first_pass_yield_pct:.1f}% | Temp={reflow_temp:.1f}°C | Status={status}")
     print("Simulation complete.")
 
 simulate_production_line()
